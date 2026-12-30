@@ -36,7 +36,17 @@ python "Working age calculator.py"
 
 ## 📸 Screenshot
 
-![Age Calculator](screenshots/age_calculator.png)
+AGE CALCULATOR UI
+
+<img width="606" height="582" alt="AGE CALCULATOR UI" src="https://github.com/user-attachments/assets/37ede272-21d7-483f-bb33-cf40f04d0abf" />
+
+AGE CALCULATOR DEMO
+
+<img width="645" height="587" alt="AGE CALCULATOR DEMO" src="https://github.com/user-attachments/assets/d510cb59-23ae-4ad5-b753-009c733e3303" />
+
+AGE CALCULATOR ERROR
+
+<img width="1302" height="653" alt="AGE CALCULATOR ERROR" src="https://github.com/user-attachments/assets/bfb2052a-f366-4dd9-8bcc-64dd68f0a382" />
 
 ## 📸 Application Preview
 
