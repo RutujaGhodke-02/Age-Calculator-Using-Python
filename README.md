@@ -34,6 +34,10 @@ python "Working age calculator.py"
 5. Enter your name and date of birth.
 6. Click on **Calculate Age** to view your age.
 
+## 📸 Screenshot
+
+![Age Calculator](screenshots/age_calculator.png)
+
 ## 📸 Application Preview
 
 The application provides a simple interface where users can enter their details and calculate their age.
